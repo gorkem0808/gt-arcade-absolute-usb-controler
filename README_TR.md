@@ -94,3 +94,7 @@ Notepad'de tuş yazması için GP20 basılı olmalıdır.
 GP20 basılı değilken Pico USB HID mouse/klavye raporu göndermez ve USB HID bağlantısını pasife alır. Böylece normal PC mouse serbest kalır. GP20 basılı tutulunca Pico tekrar aktif olur ve TinyUSB HID Absolute Mouse olarak çalışır.
 
 Kullanım: GP20 basılı tut, 1-2 saniye cihazın aktif olmasını bekle, sonra potans ve oyun tuşlarını kullan. GP20 bırakılınca normal mouse serbest kalır.
+
+
+## FIX4 NOTU
+Bu pakette TinyUSB `CFG_TUSB_OS` ve `CFG_TUSB_MCU` tekrar tanimlama hatasi giderildi. `tusb_config.h` icinde korumali `#ifndef` kullanildi.
